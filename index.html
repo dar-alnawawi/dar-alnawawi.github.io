@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>دار الإمام النووي</title>
+    <meta
+      name="claude:search"
+      content="صفحة تعريفية عربية لدار شرعية للإناث. تعرض المواد وشرحها ونظام الدراسة ووسائل التواصل، بزخارف شرقية ومخطوطات عربية."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ========== Top menu ========== -->
+    <nav>
+      <span class="brand">دار الإمام النووي</span>
+      <button id="menu" aria-label="القائمة" aria-expanded="false" aria-controls="links">
+        <span</span><span</span><span</span>
+      </button>
+      <div id="links">
+        <a href="#about">عن الدار</a>
+        <a href="#vision">رؤيتنا</a>
+        <a href="#subjects">المواد</a>
+        <a href="#system">نظام الدراسة</a>
+        <a href="#contact">تواصلي معنا</a>
+      </div>
+    </nav>
+
+    <!-- ========== First screen (name, buttons, dome) ========== -->
+    <header>
+      <div class="intro">
+        <h1>
+          <img
+            class="name"
+            src="name.png"
+            alt="دار الإمام النووي للحديث الشريف ومبادئ العلوم الشرعية للإناث"
+          />
+        </h1>
+        <img class="motto" src="motto.png" alt="نور من مشكاة النبوة" />
+        <div class="actions">
+          <a class="btn" href="#subjects">تعرّفي على المواد</a>
+          <a class="btn ghost" href="#contact">تواصلي معنا</a>
+        </div>
+      </div>
+      <img class="dome" src="dome.jpg" alt="القبة الخضراء في المسجد النبوي" />
+    </header>
+
+    <main>
+      <!-- ========== About the house ========== -->
+      <section id="about" class="marked">
+        <img class="logo" src="logo.png" alt="شعار دار الإمام النووي" />
+        <h2>عن الدار</h2>
+        <div class="panel">
+          <p><strong>دار الإمام النووي للإناث</strong></p>
+          <p>
+            تختص بعلوم الحديث الشريف ومبادئ العلوم الشرعية، تمنح الدار طالباتها شهادة مصدقة من
+            مديرية الأوقاف ومن إدارة الدار.
+          </p>
+          <p class="small">رقم الإشهار 391 لعام 2019م</p>
+        </div>
+      </section>
+
+      <!-- ========== Our vision ========== -->
+      <section id="vision">
+        <h2>رؤيتنا</h2>
+        <div class="panel">
+          <p>
+            رؤية دار الإمام النووي للحديث الشريف هي إحياء السنة النبوية، ونشر الحديث الشريف والعناية
+            بمبادئ العلوم الشرعية، إسهاماً في بناء جيل واعٍ متمسك بالقرآن والسنة، معتزٍ بشريعة الإسلام،
+            ونافع لدينه ومجتمعه، ضمن خطة متكاملة وبرامج علمية أكاديمية تقوم على الجودة والاستمرارية.
+          </p>
+        </div>
+      </section>
+
+      <!-- ========== Subjects: one <details> block per subject ========== -->
+      <section id="subjects">
+        <h2>المواد العلمية</h2>
+        <div class="grid">
+
+          <!-- Subject 1 -->
+          <details class="card">
+            <summary>
+              <span class="badge"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-quran" /></svg>
+              </span>
+              <h3>حفظ وتلاوة أجزاء من القرآن الكريم</h3>
+              <p>إتقان التلاوة وحفظ أجزاء من كتاب الله مع المراجعة المستمرة.</p>
+              <span class="more">التفاصيل</span>
+            </summary>
+            <div class="body">
+              <p>
+                تقرأ الطالبة على معلمتها، فتُصحَّح لها مخارج الحروف والأحكام، ثم تحفظ المقرر وتسمّعه
+                وتراجعه.
+              </p>
+              <h4>الأهداف</h4>
+              <ul>
+                <li>تصحيح التلاوة وتطبيق أحكام التجويد</li>
+                <li>تثبيت الحفظ بالمراجعة المنتظمة</li>
+                <li>تعزيز الصلة اليومية بالقرآن</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Subject 2 -->
+          <details class="card">
+            <summary>
+              <span class="badge"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-tafsir" /></svg>
+              </span>
+              <h3>تفسير أجزاء من القرآن الكريم</h3>
+              <p>
+                شرح وتوضيح معاني السور والآيات لفهم خطاب الله تعالى ومقاصده، لتكون التلاوة بتدبر.
+              </p>
+              <span class="more">التفاصيل</span>
+            </summary>
+            <div class="body">
+              <p>شرح وتوضيح معاني السور آية آية، لنتعلم معنى الألفاظ ونفهم بعض مراد الله منها.</p>
+              <h4>الأهداف</h4>
+              <ul>
+                <li>معرفة معاني المفردات</li>
+                <li>الاطلاع على أسباب النزول</li>
+                <li>استخراج الدروس والعمل بها</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Subject 3 -->
+          <details class="card">
+            <summary>
+              <span class="badge"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-hadith" /></svg>
+              </span>
+              <h3>حفظ الحديث الشريف</h3>
+              <p>حفظ رياض الصالحين ثم الكتب الستة.</p>
+              <span class="more">التفاصيل</span>
+            </summary>
+            <div class="body">
+              <p>تحفظ الطالبة المقرر على مراحل، وتسمّعه لمعلمتها، وتراجعه حتى يثبت.</p>
+              <h4>الأهداف</h4>
+              <ul>
+                <li>ضبط قراءة الحديث الشريف قراءة حديثية معبرة</li>
+                <li>
+                  سبر المحفوظ لنيل شهادة حفظ من الأوقاف في كل كتاب أنهت الطالبة تسميعه وتم سبره
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Subject 4 -->
+          <details class="card">
+            <summary>
+              <span class="badge"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-explain" /></svg>
+              </span>
+              <h3>شرح الحديث الشريف</h3>
+              <p>فهم معاني الأحاديث واستنباط الفوائد منها.</p>
+              <span class="more">التفاصيل</span>
+            </summary>
+            <div class="body">
+              <p>نتناول كل حديث بشرح مفرداته ومعناه، ثم نناقش ما يرشد إليه من عبادة وخلق.</p>
+              <h4>الأهداف</h4>
+              <ul>
+                <li>فهم الألفاظ والمعنى العام</li>
+                <li>استخراج الأحكام والآداب</li>
+                <li>ربط الحديث بالواقع</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Subject 5 -->
+          <details class="card">
+            <summary>
+              <span class="badge"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-terms" /></svg>
+              </span>
+              <h3>مصطلح الحديث الشريف</h3>
+              <p>العلم الذي يُعرف به المقبول من الحديث والمردود.</p>
+              <span class="more">التفاصيل</span>
+            </summary>
+            <div class="body">
+              <p>نتعلّم المصطلحات الأساسية بأمثلة مبسطة، وكيف نقد العلماء الأسانيد والمتون.</p>
+              <h4>الأهداف</h4>
+              <ul>
+                <li>التمييز بين السند والمتن</li>
+                <li>معرفة أقسام الحديث: الصحيح والحسن والضعيف</li>
+                <li>تقدير جهود العلماء في حفظ السنة</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Subject 6 -->
+          <details class="card">
+            <summary>
+              <span class="badge"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-seerah" /></svg>
+              </span>
+              <h3>السيرة النبوية الشريفة</h3>
+              <p>دراسة حياة النبي ﷺ من مولده إلى وفاته.</p>
+              <span class="more">التفاصيل</span>
+            </summary>
+            <div class="body">
+              <p>نعرض الأحداث بترتيبها الزمني، ونقف عند العبر المستفادة من كل مرحلة.</p>
+              <h4>الأهداف</h4>
+              <ul>
+                <li>معرفة أحداث العهدين المكي والمدني</li>
+                <li>التعرف على شمائله ﷺ</li>
+                <li>الاقتداء به في الأخلاق والمعاملة</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Subject 7 -->
+          <details class="card">
+            <summary>
+              <span class="badge"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-fiqh" /></svg>
+              </span>
+              <h3>الفقه الإسلامي (فقه العبادات)</h3>
+              <p>أحكام العبادات التي تحتاجها المسلمة في يومها.</p>
+              <span class="more">التفاصيل</span>
+            </summary>
+            <div class="body">
+              <p>ندرس الأحكام بأدلتها المبسطة مع تطبيقات عملية وإجابة عن أسئلة الطالبات.</p>
+              <h4>الأهداف</h4>
+              <ul>
+                <li>الطهارة والصلاة</li>
+                <li>الصيام والزكاة والحج</li>
+                <li>تصحيح الأخطاء الشائعة في العبادة</li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Subject 8 -->
+          <details class="card">
+            <summary>
+              <span class="badge"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-arabic" /></svg>
+              </span>
+              <h3>اللغة العربية</h3>
+              <p>مفتاح فهم القرآن الكريم والسنة النبوية.</p>
+              <span class="more">التفاصيل</span>
+            </summary>
+            <div class="body">
+              <p>نتعلّم القواعد الأساسية ونطبّقها على نصوص من القرآن والحديث.</p>
+              <h4>الأهداف</h4>
+              <ul>
+                <li>أساسيات النحو والصرف</li>
+                <li>تقويم اللسان عند القراءة</li>
+                <li>تحسين الفهم والتعبير</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== Study system ========== -->
+      <section id="system" class="marked">
+        <h2>نظام الدراسة</h2>
+        <div class="stats">
+          <div><strong>سنتان</strong><span>مدة الدراسة</span></div>
+          <div><strong>٤</strong><span>مستويات</span></div>
+          <div><strong>٦ أشهر</strong><span>لكل مستوى</span></div>
+        </div>
+        <div class="panel">
+          <h3>المستوى الكامل</h3>
+          <p>للمتفرغات، ويشمل جميع المواد.</p>
+        </div>
+        <div class="panel offer">
+          <h3>
+            <svg class="horn" aria-hidden="true"><use href="#icon-megaphone" /></svg>
+            <span>فرصة رائعة لغير المتفرغات</span>
+            <svg class="horn flip" aria-hidden="true"><use href="#icon-megaphone" /></svg>
+          </h3>
+          <p>يمكنك الانتساب من خلال التسجيل باختيار بعض المواد.</p>
+        </div>
+      </section>
+
+      <!-- ========== Contact (links are set in script.js) ========== -->
+      <section id="contact">
+        <h2>تواصلي معنا</h2>
+        <div class="social">
+          <a id="whatsapp" target="_blank" rel="noopener" aria-label="واتساب"
+            ><svg aria-hidden="true"><use href="#icon-whatsapp" /></svg>
+          </a>
+          <a id="facebook" target="_blank" rel="noopener" aria-label="فيسبوك"
+            ><svg aria-hidden="true"><use href="#icon-facebook" /></svg>
+          </a>
+        </div>
+        <p>
+          <a id="phone" class="phone" dir="ltr" href="https://wa.me/963940483928" target="_blank" rel="noopener">+963 940 483 928</a>
+        </p>
+        <p id="address"></p>
+        <a class="btn" id="map" target="_blank" rel="noopener"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-pin" /></svg> موقعنا على الخريطة</a
+        >
+        <p id="soon" role="status"></p>
+      </section>
+    </main>
+
+    <!-- ========== Footer ========== -->
+    <footer>
+      <svg aria-hidden="true"><use href="#icon-quran" /></svg>
+      <p>معهد علمي شرعي متخصص بتدريس الحديث النبوي الشريف ومبادئ العلوم الشرعية</p>
+    </footer>
+
+    <!-- ========== Icon drawings: defined once here, used above with <use>. No need to edit ========== -->
+    <svg class="sprite" aria-hidden="true">
+      <symbol id="icon-quran" viewBox="0 0 24 24">
+        <path d="M12 5v16" />
+        <path
+          d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
+        />
+      </symbol>
+      <symbol id="icon-tafsir" viewBox="0 0 24 24">
+        <path d="m21 21-4.34-4.34" />
+        <circle cx="11" cy="11" r="8" />
+      </symbol>
+      <symbol id="icon-hadith" viewBox="0 0 24 24">
+        <path d="M15 12h-5" />
+        <path d="M15 8h-5" />
+        <path d="M19 17V5a2 2 0 0 0-2-2H4" />
+        <path
+          d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"
+        />
+      </symbol>
+      <symbol id="icon-explain" viewBox="0 0 24 24">
+        <path
+          d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+        />
+        <path d="M9 18h6" />
+        <path d="M10 22h4" />
+      </symbol>
+      <symbol id="icon-terms" viewBox="0 0 24 24">
+        <path d="M12 3v18" />
+        <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
+        <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" />
+        <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
+        <path d="M7 21h10" />
+      </symbol>
+      <symbol id="icon-seerah" viewBox="0 0 24 24">
+        <path d="M10 18v-7" />
+        <path
+          d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"
+        />
+        <path d="M14 18v-7" />
+        <path d="M18 18v-7" />
+        <path d="M3 22h18" />
+        <path d="M6 18v-7" />
+      </symbol>
+      <symbol id="icon-fiqh" viewBox="0 0 24 24">
+        <path
+          d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05"
+        />
+        <path
+          d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"
+        />
+      </symbol>
+      <symbol id="icon-arabic" viewBox="0 0 24 24">
+        <path d="M13 21h8" />
+        <path
+          d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"
+        />
+      </symbol>
+      <symbol id="icon-megaphone" viewBox="0 0 24 24">
+        <path
+          d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"
+        />
+        <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" />
+        <path d="M8 6v8" />
+      </symbol>
+      <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+        />
+      </symbol>
+      <symbol id="icon-facebook" viewBox="0 0 24 24">
+        <path
+          d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"
+        />
+      </symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24">
+        <path
+          d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+        />
+        <circle cx="12" cy="10" r="3" />
+      </symbol>
+    </svg>
+    <script src="script.js"></script>
+  </body>
+</html>

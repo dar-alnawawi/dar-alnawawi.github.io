@@ -1,0 +1,624 @@
+/*
+  Contents:
+  1. General
+  2. Top menu
+  3. First screen
+  4. Sections and headings
+  5. Subject cards
+  6. Study system
+  7. Contact
+  8. Buttons
+  9. Footer
+  10. Phones
+*/
+
+/* ========== 1. General ========== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px; /* so the menu does not cover headings */
+}
+
+body {
+  font-family: "Geeza Pro", "Noto Naskh Arabic", Tahoma, serif;
+  background: #fbf8ef;
+  color: #1f3329;
+  line-height: 2;
+  text-align: center;
+}
+
+/* the ornament background */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url(pattern.png) 0 0 / 520px;
+  opacity: 0.55;
+}
+
+/* hides the box that stores the icon drawings */
+.sprite {
+  display: none;
+}
+
+/* shared style for the line icons */
+.ic,
+.horn,
+footer svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ========== 2. Top menu ========== */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: #0f4a38;
+  border-bottom: 3px solid #c9a44c;
+}
+
+nav a {
+  color: #f6e9bf;
+  text-decoration: none;
+}
+
+.brand {
+  color: #f0d58a;
+  font-weight: bold;
+}
+
+#links {
+  display: flex;
+  gap: 20px;
+}
+
+/* the three-line button (shown on phones only) */
+#menu {
+  display: none;
+  background: none;
+  border: 0;
+  padding: 8px;
+  cursor: pointer;
+}
+
+#menu span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  margin: 5px;
+  background: #f0d58a;
+  transition: 0.3s;
+}
+
+/* turn the three lines into an X when the menu is open */
+#menu[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+#menu[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+#menu[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ========== 3. First screen ========== */
+
+header {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 32px;
+  max-width: 1000px;
+  min-height: calc(100svh - 60px);
+  margin: auto;
+  padding: 24px 20px;
+}
+
+.intro {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+}
+
+.name {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+}
+
+.motto {
+  width: clamp(110px, 14vw, 160px);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dome {
+  justify-self: center;
+  width: 100%;
+  max-width: 380px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border: 3px solid #c9a44c;
+  border-radius: 999px 999px 18px 18px;
+  animation: rise 1s ease both;
+  transition: transform 0.4s;
+}
+
+.dome:hover {
+  transform: translateY(-6px);
+}
+
+/* items appear one after another when the page opens */
+.intro > * {
+  animation: rise 0.8s ease both;
+}
+
+.intro > :nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.intro > :nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+}
+
+/* ========== 4. Sections and headings ========== */
+
+section {
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 16px;
+  overflow: hidden;
+}
+
+/* faded calligraphy behind some sections */
+.marked::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url(motto.png) center / min(80%, 420px) no-repeat;
+  opacity: 0.07;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #0f4a38;
+  font-size: 1.8rem;
+}
+
+/* small gold shapes beside each title */
+h2::before,
+h2::after {
+  content: "❖";
+  margin: 0 12px;
+  color: #c9a44c;
+  font-size: 1rem;
+  vertical-align: middle;
+}
+
+h3 {
+  color: #0f4a38;
+  font-size: 1.15rem;
+}
+
+.logo {
+  width: min(320px, 85%);
+  margin-bottom: 24px;
+}
+
+/* white boxes */
+.panel,
+.card {
+  background: rgba(255, 253, 247, 0.93);
+  border: 1px solid #c9a44c;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(15, 74, 56, 0.08);
+}
+
+.panel {
+  max-width: 640px;
+  margin: 0 auto 16px;
+  padding: 22px 18px;
+}
+
+.small {
+  color: #77705c;
+  font-size: 0.9rem;
+}
+
+/* ========== 5. Subject cards ========== */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  align-items: start;
+  gap: 16px;
+}
+
+.card {
+  padding: 20px;
+  border-top: 5px solid #0f4a38;
+}
+
+summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* round icon at the top of each card */
+.badge {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 10px;
+  background: #0f4a38;
+  color: #f0d58a;
+  border: 2px solid #c9a44c;
+  border-radius: 50%;
+}
+
+.badge .ic {
+  width: 30px;
+  height: 30px;
+}
+
+.more {
+  color: #8f6f1f;
+  font-weight: bold;
+}
+
+.card[open] .more {
+  display: none;
+}
+
+.body {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #c9a44c;
+  text-align: right;
+}
+
+ul {
+  padding-right: 20px;
+}
+
+/* ========== 6. Study system ========== */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 640px;
+  margin: 0 auto 18px;
+}
+
+.stats div {
+  display: grid;
+  align-content: center;
+  padding: 28px 4px 14px;
+  background: #0f4a38;
+  color: #fff;
+  border: 2px solid #c9a44c;
+  border-radius: 50% 50% 14px 14px / 30% 30% 14px 14px;
+}
+
+.stats strong {
+  color: #f0d58a;
+  font-size: 1.45rem;
+}
+
+/* the box for part-time students */
+.offer {
+  border-width: 2px;
+}
+
+.offer h3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.horn {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  color: #b8922f;
+  fill: #f0d58a;
+}
+
+.horn.flip {
+  transform: scaleX(-1);
+}
+
+/* ========== 7. Contact ========== */
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 12px;
+}
+
+.social a {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  background: #0f4a38;
+  color: #f0d58a;
+  border: 2px solid #c9a44c;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.social svg {
+  fill: currentColor;
+  width: 30px;
+  height: 30px;
+}
+
+.phone {
+  color: #0f4a38;
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+
+/* ========== 8. Buttons ========== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px 24px;
+  background: #c9a44c;
+  color: #0f3d2c;
+  border: 2px solid #c9a44c;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn:hover,
+.btn:active {
+  transform: scale(1.05);
+}
+
+.btn.ghost {
+  background: transparent;
+}
+
+.btn .ic {
+  width: 20px;
+  height: 20px;
+}
+
+/* ========== 9. Footer ========== */
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: #0f4a38;
+  color: #f6e9bf;
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+footer svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: #f0d58a;
+}
+
+/* ========== 10. Phones ========== */
+
+@media (max-width: 700px) {
+  #menu {
+    display: block;
+  }
+
+  #links {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+  }
+
+  #links.open {
+    display: flex;
+  }
+
+  #links a {
+    padding: 8px;
+    border-top: 1px solid rgba(240, 213, 138, 0.25);
+  }
+
+  /* first screen */
+  header {
+    grid-template-columns: 1fr;
+    align-content: center;
+    gap: 14px;
+    padding: 14px 16px 20px;
+  }
+
+  .intro {
+    gap: 10px;
+  }
+
+  .name {
+    max-width: 340px;
+  }
+
+  .motto {
+    width: 80px;
+  }
+
+  .btn {
+    margin-top: 0;
+    padding: 6px 18px;
+    font-size: 0.9rem;
+  }
+
+  .dome {
+    width: min(76vw, 300px);
+    height: min(40svh, 340px);
+    aspect-ratio: auto;
+  }
+
+  /* smaller text and spacing */
+  body {
+    font-size: 0.93rem;
+    line-height: 1.8;
+  }
+
+  section {
+    padding: 26px 14px;
+  }
+
+  h2 {
+    margin-bottom: 14px;
+    font-size: 1.35rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+  }
+
+  .logo {
+    width: 210px;
+    margin-bottom: 10px;
+  }
+
+  .panel {
+    padding: 14px;
+  }
+
+  /* subject cards become short rows: icon beside the text */
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .card {
+    padding: 12px;
+    border-top-width: 1px;
+    border-right: 4px solid #0f4a38;
+    border-radius: 14px;
+    text-align: right;
+  }
+
+  summary {
+    display: grid;
+    grid-template-columns: 42px 1fr;
+    column-gap: 12px;
+    align-items: start;
+  }
+
+  .badge {
+    grid-row: span 3;
+    width: 42px;
+    height: 42px;
+    margin: 2px 0 0;
+  }
+
+  .badge .ic {
+    width: 21px;
+    height: 21px;
+  }
+
+  summary p {
+    font-size: 0.87rem;
+  }
+
+  .more {
+    font-size: 0.8rem;
+  }
+
+  /* study system */
+  .stats div {
+    padding: 18px 4px 8px;
+    font-size: 0.8rem;
+  }
+
+  .stats strong {
+    font-size: 1.1rem;
+  }
+
+  .offer h3 {
+    gap: 6px;
+    font-size: 0.95rem;
+  }
+
+  .horn {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* contact */
+  .social a {
+    width: 50px;
+    height: 50px;
+  }
+
+  .social svg {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+/* no movement for people who turned animations off */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
