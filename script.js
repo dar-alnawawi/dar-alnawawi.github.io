@@ -5,11 +5,11 @@
 
 const LINKS = {
   facebook: "https://www.facebook.com/share/1DRQ2UMSS1/?mibextid=wwXIfr", // Facebook page link
-  whatsapp: "https://www.whatsapp.com/channel/0029Vb8uf5R9Bb5ukqJ4xA05", // WhatsApp icon: put the group link here
+  whatsapp: "https://www.whatsapp.com/channel/0029Vb8uf5R9Bb5ukqJ4xA05", // WhatsApp icon
   map: "https://maps.app.goo.gl/zmChSRq6iycivgi38", // Google Maps link
 };
 
-const ADDRESS = "حلب"; // full address
+const ADDRESS = "حلب - حلب الجديدة، ملحق جامع السيدة نفيسة"; // full address
 
 // ================================================
 // 2. Show the address and connect the links
