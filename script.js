@@ -1,23 +1,21 @@
-
+// ================================================
+// 1. Your links and address (edit only this part)
+//    Put each link between the quotes.
 // ================================================
 
 const LINKS = {
   facebook: "https://www.facebook.com/share/1DRQ2UMSS1/?mibextid=wwXIfr", // Facebook page link
-  whatsapp: "https://whatsapp.com/channel/0029Vb8uf5R9Bb5ukqJ4xA05", // WhatsApp link
-  map: "https://maps.app.goo.gl/SefdMANC79s1CPY26", // Google Maps link
+  whatsapp: "https://www.whatsapp.com/channel/0029Vb8uf5R9Bb5ukqJ4xA05", // WhatsApp icon: put the group link here
+  map: "https://maps.app.goo.gl/zmChSRq6iycivgi38", // Google Maps link
 };
 
-const ADDRESS = "حلب - حلب الجديدة، ملحق جامع السيدة نفيسة"; // full address
-
+const ADDRESS = "حلب"; // full address
 
 // ================================================
 // 2. Show the address and connect the links
 // ================================================
 
 document.getElementById("address").textContent = ADDRESS;
-
-// tapping the phone number opens the same WhatsApp chat
-
 
 for (const [id, url] of Object.entries(LINKS)) {
   const button = document.getElementById(id);

@@ -13,57 +13,78 @@
   <body>
     <!-- ========== Top menu ========== -->
     <nav>
-      <span class="brand">دار الإمام النووي</span>
+      <span class="brand">دار الإمام النووي (فرع الإناث)</span>
       <button id="menu" aria-label="القائمة" aria-expanded="false" aria-controls="links">
         <span></span><span></span><span></span>
       </button>
       <div id="links">
+        <a href="#who">لمن الدار</a>
         <a href="#about">عن الدار</a>
         <a href="#vision">رؤيتنا</a>
+        <a href="#goals">الأهداف</a>
         <a href="#subjects">المواد</a>
         <a href="#system">نظام الدراسة</a>
         <a href="#contact">تواصلي معنا</a>
       </div>
     </nav>
 
-    <!-- ========== First screen (name, buttons, dome) ========== -->
+    <!-- ========== First screen: motto, dome, two buttons ========== -->
     <header>
-      <div class="intro">
-        <h1>
-          <img
-            class="name"
-            src="name.png"
-            alt="دار الإمام النووي للحديث الشريف ومبادئ العلوم الشرعية للإناث"
-          />
-        </h1>
-        <img class="motto" src="motto.png" alt="نور من مشكاة النبوة" />
-        <div class="actions">
-          <a class="btn" href="#subjects">تعرّفي على المواد</a>
-          <a class="btn ghost" href="#contact">تواصلي معنا</a>
-        </div>
-      </div>
+      <h1 class="hidden-title">دار الإمام النووي للحديث الشريف ومبادئ العلوم الشرعية للإناث</h1>
+      <img class="motto" src="motto.png" alt="نور من مشكاة النبوة" />
       <img class="dome" src="dome.jpg" alt="القبة الخضراء في المسجد النبوي" />
+      <div class="actions">
+        <a class="btn" href="#subjects">للتعرّف على المواد </a>
+        <a class="btn" href="#contact">للتواصل معنا</a>
+      </div>
     </header>
 
+    <!-- ========== Welcome text and main points ========== -->
+    <div class="intro">
+      <p class="lead big">حيث يلتقي نور المعرفة بأصالة المنهج وحداثة الأسلوب وأفضل الكوادر المختصة</p>
+      <a class="btn" href="https://wa.me/963940483928?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%85%D9%82%D8%B9%D8%AF" target="_blank" rel="noopener">احجزي مقعدك الآن</a>
+      <p class="lead"> لتكوني جزءاً من رحلة التغيير والبناء</p>
+      <ul class="features">
+          <li><svg class="ic" aria-hidden="true"><use href="#icon-lightbulb" /></svg> وعيٌ شرعيٌ راسخ</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#icon-flower" /></svg> تطبيق عملي</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#icon-sparkles" /></svg> خطة متكاملة ومنهج مدروس</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#icon-sprout" /></svg> لحُسن أثرٍ في حياتكِ ومجتمعكِ</li>
+        </ul>
+    </div>
+
     <main>
+      <!-- ========== Who is this house for ========== -->
+      <section id="who">
+        <h2>لمن هذه الدار</h2>
+        <ul class="who">
+          <li>لمن تبحث عن بيئة آمنة وصحبةٍ صالحة لبناء مرجعيتها الشرعية عن بصيرةٍ ودليل</li>
+          <li>لمن تؤمن أن تغيير الواقع يبدأ من وعي راسخ و بخطوة جادة</li>
+          <li>لمن ترى في حفظ السنة النبوية المطهرة فَهماً ومسؤولية، وتستعدّ لتكون جزءاً من جيلٍ يصون المنهج ويُحييه.</li>
+          <li>لمن تبحث عن منهجٍ يرتقي بوعيها من القراءة المتفرقة إلى البناء المؤسسي الرصين.</li>
+        </ul>
+        <div class="panel welcome">
+          <p><strong>أهلاً بكِ طالبة العلم أُمَّاً كنت أم شابة أم موظفة..</strong></p>
+          <p>تفتح دار الإمام النووي أبوابها من جديد لاستقبال دفعة جديدة من طالبات العلم المتميزات، سائلين المولى عز وجل النفع ودوام الأثر الطيب المبارك بفضله وكرمه.</p>
+        </div>
+      </section>
+
       <!-- ========== About the house ========== -->
       <section id="about" class="marked">
         <img class="logo" src="logo.png" alt="شعار دار الإمام النووي" />
         <h2>عن الدار</h2>
         <div class="panel">
           <p><strong>دار الإمام النووي للإناث</strong></p>
-          <p>
-            تختص بعلوم الحديث الشريف ومبادئ العلوم الشرعية، تمنح الدار طالباتها شهادة مصدقة من
-            مديرية الأوقاف ومن إدارة الدار.
-          </p>
-          <p class="small">رقم الإشهار 391 لعام 2019م</p>
+          <p class="special">تختص بعلوم الحديث الشريف ومبادئ العلوم الشرعية، تمنح الدار طالباتها شهادة مصدقة من
+            مديرية الأوقاف ومن إدارة الدار.</p>
+          <p class="small">رقم الإشهار <span class="num">391</span> لعام <span class="num">2019م</span></p>
         </div>
       </section>
 
       <!-- ========== Our vision ========== -->
       <section id="vision">
-        <h2>رؤيتنا</h2>
+        <h2>رؤية الدار</h2>
         <div class="panel">
+          <p><strong>نشر الحديث النبوي الشريف ومبادئ العلوم الشرعية، برؤية تجمع أصالة القديم وحداثة الأسلوب والحاجة المعاصرة، وتيسير تعلمها وتمكينها لدى الطالبات من التخصصات المتعددة، سواء الشرعية أو العلمية أو الأدبية أو غيرها.</strong></p>
           <p>
             رؤية دار الإمام النووي للحديث الشريف هي إحياء السنة النبوية، ونشر الحديث الشريف والعناية
             بمبادئ العلوم الشرعية، إسهاماً في بناء جيل واعٍ متمسك بالقرآن والسنة، معتزٍ بشريعة الإسلام،
@@ -72,181 +93,181 @@
         </div>
       </section>
 
+      <!-- ========== Goals of the house ========== -->
+      <section id="goals">
+        <h2>أهداف الدار</h2>
+        <div class="goals">
+          <div class="goal">
+            <span class="order">أولاً</span>
+            <h3>العناية بالقرآن الكريم</h3>
+            <p>من خلال:</p>
+            <ul>
+              <li>إتقان تلاوة القرآن الكريم وتحفيظه.</li>
+              <li>تفسير ثلاثة أجزاء من القرآن الكريم في كل مستوى دراسي في الدار.</li>
+            </ul>
+          </div>
+          <div class="goal">
+            <span class="order">ثانياً</span>
+            <h3>العناية بالحديث النبوي الشريف</h3>
+            <p>من خلال:</p>
+            <ul>
+              <li>إتقان علم الحديث النبوي الشريف رواية ودراية.</li>
+              <li>التدرب على كيفية تخريج الأحاديث النبوية الشريفة.</li>
+            </ul>
+          </div>
+          <div class="goal">
+            <span class="order">ثالثاً</span>
+            <h3>التأصيل في عدة علوم شرعية</h3>
+            <p>من خلال محاضرات في علوم إسلامية متنوعة، منها:</p>
+            <ul>
+              <li>العقيدة الإسلامية.</li>
+              <li>السيرة النبوية العطرة.</li>
+              <li>الفقه الإسلامي.</li>
+              <li>اللغة العربية.</li>
+              <li>الأخلاق الإسلامية.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <!-- ========== Subjects: one <details> block per subject ========== -->
       <section id="subjects">
         <h2>المواد العلمية</h2>
+        <h3 class="group">القرآن الكريم</h3>
         <div class="grid">
-
           <!-- Subject 1 -->
           <details class="card">
             <summary>
-              <span class="badge"
-                ><svg class="ic" aria-hidden="true"><use href="#icon-quran" /></svg>
-              </span>
+              <span class="badge"><svg class="ic" aria-hidden="true"><use href="#icon-quran" /></svg></span>
               <h3>حفظ وتلاوة أجزاء من القرآن الكريم</h3>
-              <p>إتقان التلاوة وحفظ أجزاء من كتاب الله مع المراجعة المستمرة.</p>
+              <p>إتقانُ أداءٍ ومسارات حفظ وتثبيت ضمن خطة متكاملة.</p>
               <span class="more">التفاصيل</span>
             </summary>
             <div class="body">
-              <p>
-                تقرأ الطالبة على معلمتها، فتُصحَّح لها مخارج الحروف والأحكام، ثم تحفظ المقرر وتسمّعه
-                وتراجعه.
-              </p>
-              <h4>الأهداف</h4>
+              <h4>وذلك من خلال:</h4>
               <ul>
-                <li>تصحيح التلاوة وتطبيق أحكام التجويد</li>
-                <li>تثبيت الحفظ بالمراجعة المنتظمة</li>
-                <li>تعزيز الصلة اليومية بالقرآن</li>
+                <li>تصحيح مخارج الحروف وأحكام التجويد</li>
+                <li>تثبيت الحفظ بمراجعة منظمة</li>
+                <li>تعزيز الصلة اليومية بكتاب الله</li>
               </ul>
             </div>
           </details>
-
           <!-- Subject 2 -->
           <details class="card">
             <summary>
-              <span class="badge"
-                ><svg class="ic" aria-hidden="true"><use href="#icon-tafsir" /></svg>
-              </span>
+              <span class="badge"><svg class="ic" aria-hidden="true"><use href="#icon-tafsir" /></svg></span>
               <h3>تفسير أجزاء من القرآن الكريم</h3>
-              <p>
-                شرح وتوضيح معاني السور والآيات لفهم خطاب الله تعالى ومقاصده، لتكون التلاوة بتدبر.
-              </p>
+              <p>قراءةٌ مقاصدية تربط الآية بسياقها، وتُسقط معاني الآيات على الواقع، لتثمر التلاوة فهماً وعملاً.</p>
               <span class="more">التفاصيل</span>
             </summary>
             <div class="body">
-              <p>شرح وتوضيح معاني السور آية آية، لنتعلم معنى الألفاظ ونفهم بعض مراد الله منها.</p>
-              <h4>الأهداف</h4>
+              <h4>وذلك من خلال:</h4>
               <ul>
-                <li>معرفة معاني المفردات</li>
+                <li>فهم المفردات القرآنية</li>
                 <li>الاطلاع على أسباب النزول</li>
-                <li>استخراج الدروس والعمل بها</li>
+                <li>استخراج الدروس والعمل بها.</li>
+                <li>ذكر فوائد وإضافات علمية قيّمة.</li>
               </ul>
             </div>
           </details>
-
+        </div>
+        <h3 class="group">الحديث الشريف</h3>
+        <div class="grid">
           <!-- Subject 3 -->
           <details class="card">
             <summary>
-              <span class="badge"
-                ><svg class="ic" aria-hidden="true"><use href="#icon-hadith" /></svg>
-              </span>
-              <h3>حفظ الحديث الشريف</h3>
-              <p>حفظ رياض الصالحين ثم الكتب الستة.</p>
+              <span class="badge"><svg class="ic" aria-hidden="true"><use href="#icon-hadith" /></svg></span>
+              <h3>الحديث الشريف حفظاً</h3>
+              <p>مسارٌ متكامل في درب النور يبدأ من رياض الصالحين ويكتمل بالكتب الستة مع سند متصل وشهادة معتمدة.</p>
               <span class="more">التفاصيل</span>
             </summary>
             <div class="body">
-              <p>تحفظ الطالبة المقرر على مراحل، وتسمّعه لمعلمتها، وتراجعه حتى يثبت.</p>
-              <h4>الأهداف</h4>
+              <h4>وذلك من خلال:</h4>
               <ul>
-                <li>ضبط قراءة الحديث الشريف قراءة حديثية معبرة</li>
-                <li>
-                  سبر المحفوظ لنيل شهادة حفظ من الأوقاف في كل كتاب أنهت الطالبة تسميعه وتم سبره
-                </li>
+                <li>برامج مدروسة لخطة حفظ متين وأداءٍ متميز</li>
+                <li>تعليم كيفية القراءة الحديثية</li>
               </ul>
             </div>
           </details>
-
           <!-- Subject 4 -->
           <details class="card">
             <summary>
-              <span class="badge"
-                ><svg class="ic" aria-hidden="true"><use href="#icon-explain" /></svg>
-              </span>
-              <h3>شرح الحديث الشريف</h3>
-              <p>فهم معاني الأحاديث واستنباط الفوائد منها.</p>
+              <span class="badge"><svg class="ic" aria-hidden="true"><use href="#icon-explain" /></svg></span>
+              <h3>الحديث الشريف شرحاً</h3>
+              <p>فقهُ النصّ واستنباطُ فوائده.</p>
               <span class="more">التفاصيل</span>
             </summary>
             <div class="body">
-              <p>نتناول كل حديث بشرح مفرداته ومعناه، ثم نناقش ما يرشد إليه من عبادة وخلق.</p>
-              <h4>الأهداف</h4>
               <ul>
-                <li>فهم الألفاظ والمعنى العام</li>
-                <li>استخراج الأحكام والآداب</li>
-                <li>ربط الحديث بالواقع</li>
+                <li>تقفي أثر الهدي المحمدي المبارك وكيفية إسقاط إرشاداته على قضايا الواقع والحياة المعاشة.</li>
               </ul>
             </div>
           </details>
-
+        </div>
+        <div class="grid four">
           <!-- Subject 5 -->
           <details class="card">
             <summary>
-              <span class="badge"
-                ><svg class="ic" aria-hidden="true"><use href="#icon-terms" /></svg>
-              </span>
+              <span class="badge"><svg class="ic" aria-hidden="true"><use href="#icon-terms" /></svg></span>
               <h3>مصطلح الحديث الشريف</h3>
-              <p>العلم الذي يُعرف به المقبول من الحديث والمردود.</p>
+              <p>علم جليل اختص الله به هذه الأمة.. الإسناد..</p>
               <span class="more">التفاصيل</span>
             </summary>
             <div class="body">
-              <p>نتعلّم المصطلحات الأساسية بأمثلة مبسطة، وكيف نقد العلماء الأسانيد والمتون.</p>
-              <h4>الأهداف</h4>
               <ul>
-                <li>التمييز بين السند والمتن</li>
-                <li>معرفة أقسام الحديث: الصحيح والحسن والضعيف</li>
-                <li>تقدير جهود العلماء في حفظ السنة</li>
+                <li>منهجيةُ النقد العلمي بدراسة الحديث سنداً ومتناً</li>
+                <li>تدرج علمي للوصول إلى إتقان هذا العلم الدقيق المبارك</li>
               </ul>
             </div>
           </details>
-
           <!-- Subject 6 -->
           <details class="card">
             <summary>
-              <span class="badge"
-                ><svg class="ic" aria-hidden="true"><use href="#icon-seerah" /></svg>
-              </span>
+              <span class="badge"><svg class="ic" aria-hidden="true"><use href="#icon-dome" /></svg></span>
               <h3>السيرة النبوية الشريفة</h3>
-              <p>دراسة حياة النبي ﷺ من مولده إلى وفاته.</p>
+              <p>دراسة السيرة النبوية الشريفة وبناءُ القدوة في الأخلاق والمعاملة.</p>
               <span class="more">التفاصيل</span>
             </summary>
             <div class="body">
-              <p>نعرض الأحداث بترتيبها الزمني، ونقف عند العبر المستفادة من كل مرحلة.</p>
-              <h4>الأهداف</h4>
+              <h4>وذلك من خلال:</h4>
               <ul>
-                <li>معرفة أحداث العهدين المكي والمدني</li>
-                <li>التعرف على شمائله ﷺ</li>
-                <li>الاقتداء به في الأخلاق والمعاملة</li>
+                <li>دراسة العهدين المكي والمدني</li>
+                <li>التعرّف على الشمائل النبوية والهدي المحمدي</li>
+                <li>الاقتداء به ﷺ سلوكاً ومنهجاً.</li>
               </ul>
             </div>
           </details>
-
           <!-- Subject 7 -->
           <details class="card">
             <summary>
-              <span class="badge"
-                ><svg class="ic" aria-hidden="true"><use href="#icon-fiqh" /></svg>
-              </span>
+              <span class="badge"><svg class="ic" aria-hidden="true"><use href="#icon-fiqh" /></svg></span>
               <h3>الفقه الإسلامي (فقه العبادات)</h3>
-              <p>أحكام العبادات التي تحتاجها المسلمة في يومها.</p>
+              <p>هل تريدين أن تعبدي الله على بصيرة..؟</p>
               <span class="more">التفاصيل</span>
             </summary>
             <div class="body">
-              <p>ندرس الأحكام بأدلتها المبسطة مع تطبيقات عملية وإجابة عن أسئلة الطالبات.</p>
-              <h4>الأهداف</h4>
+              <p>ندرس الأحكام الفقهية مقرونةً بالدليل.</p>
+              <h4>وذلك من خلال:</h4>
               <ul>
-                <li>الطهارة والصلاة</li>
-                <li>الصيام والزكاة والحج</li>
-                <li>تصحيح الأخطاء الشائعة في العبادة</li>
+                <li>إتقان أحكام الطهارة والصلاة، والصيام والزكاة والحج</li>
+                <li>تصحيح الأخطاء الشائعة والمفاهيم الخاطئة وبناء مرجعيةٍ فقهيةٍ سليمة</li>
+                <li>امتلاك أدوات الفهم التي تحميكِ من التشتّت والفتاوى العشوائية.</li>
               </ul>
             </div>
           </details>
-
           <!-- Subject 8 -->
           <details class="card">
             <summary>
-              <span class="badge"
-                ><svg class="ic" aria-hidden="true"><use href="#icon-arabic" /></svg>
-              </span>
+              <span class="badge"><svg class="ic" aria-hidden="true"><use href="#icon-dad" /></svg></span>
               <h3>اللغة العربية</h3>
-              <p>مفتاح فهم القرآن الكريم والسنة النبوية.</p>
+              <p>إحكامُ الآلة لضبط فهم الوحي، وسلامةِ اللسان والبيان.</p>
               <span class="more">التفاصيل</span>
             </summary>
             <div class="body">
-              <p>نتعلّم القواعد الأساسية ونطبّقها على نصوص من القرآن والحديث.</p>
-              <h4>الأهداف</h4>
               <ul>
-                <li>أساسيات النحو والصرف</li>
-                <li>تقويم اللسان عند القراءة</li>
-                <li>تحسين الفهم والتعبير</li>
+                <li>تعلم أساسيات النحو والصرف بتطبيقٍ مباشر على القرآن والحديث والشعر</li>
+                <li>الارتقاء بالفهم والتعبير.</li>
+                <li>فوائد بلاغية ونحوية قيّمة.</li>
               </ul>
             </div>
           </details>
@@ -268,8 +289,8 @@
         <div class="panel offer">
           <h3>
             <svg class="horn" aria-hidden="true"><use href="#icon-megaphone" /></svg>
-            <span>فرصة رائعة لغير المتفرغات</span>
-            <svg class="horn flip" aria-hidden="true"><use href="#icon-megaphone" /></svg>
+            <span>فرصة رائعة لغير المتفرغات</span
+            ><svg class="horn flip" aria-hidden="true"><use href="#icon-megaphone" /></svg>
           </h3>
           <p>يمكنك الانتساب من خلال التسجيل باختيار بعض المواد.</p>
         </div>
@@ -300,7 +321,7 @@
     <!-- ========== Footer ========== -->
     <footer>
       <svg aria-hidden="true"><use href="#icon-quran" /></svg>
-      <p>معهد علمي شرعي متخصص بتدريس الحديث النبوي الشريف ومبادئ العلوم الشرعية</p>
+      <p>معهد علمي شرعي أكاديمي متخصص بتدريس الحديث النبوي الشريف ومبادئ العلوم الشرعية</p>
     </footer>
 
     <!-- ========== Icon drawings: defined once here, used above with <use>. No need to edit ========== -->
@@ -383,6 +404,28 @@
           d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
         />
         <circle cx="12" cy="10" r="3" />
+      </symbol>
+      <symbol id="icon-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></symbol>
+      <symbol id="icon-flower" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /> <path d="M12 16.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 1 1 4.5 4.5 4.5 4.5 0 1 1-4.5 4.5" /> <path d="M12 7.5V9" /> <path d="M7.5 12H9" /> <path d="M16.5 12H15" /> <path d="M12 16.5V15" /> <path d="m8 8 1.88 1.88" /> <path d="M14.12 9.88 16 8" /> <path d="m8 16 1.88-1.88" /> <path d="M14.12 14.12 16 16" /></symbol>
+      <symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol>
+      <symbol id="icon-sprout" viewBox="0 0 24 24"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></symbol>
+      <!-- green dome -->
+      <symbol id="icon-dome" viewBox="0 0 24 24">
+        <path d="M12 2v3" />
+        <path d="M12 5c1 2.5 7 3.5 7 8.5 0 1-.4 1.800-1 2.500H6c-.6-.7-1-1.500-1-2.500C5 8.500 11 7.500 12 5Z" />
+        <path d="M5 16h14v5H5z" />
+        <path d="M10 21v-1.500a2 2 0 0 1 4 0V21" />
+        <path d="M3 21h18" />
+      </symbol>
+      <!-- the letter Dad with small letters around it -->
+      <symbol id="icon-dad" viewBox="0 0 24 24">
+        <g fill="currentColor" stroke="none" text-anchor="middle" font-family="Geeza Pro, Noto Naskh Arabic, serif">
+          <text x="12" y="15" font-size="15" font-weight="bold">ض</text>
+          <text x="4" y="7" font-size="7">ع</text>
+          <text x="20" y="7" font-size="7">ن</text>
+          <text x="5" y="22" font-size="7">م</text>
+          <text x="19" y="22" font-size="7">و</text>
+        </g>
       </symbol>
     </svg>
     <script src="script.js"></script>

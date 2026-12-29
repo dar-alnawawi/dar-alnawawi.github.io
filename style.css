@@ -33,14 +33,16 @@ body {
   text-align: center;
 }
 
-/* the ornament background */
+/* the ornament background: small shapes, stronger at the top and bottom */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
   background: url(pattern.png) 0 0 / 520px;
-  opacity: 0.55;
+  -webkit-mask-image: linear-gradient(#000, rgba(0, 0, 0, 0.2) 45%, #000);
+  mask-image: linear-gradient(#000, rgba(0, 0, 0, 0.2) 45%, #000);
+  opacity: 0.75;
 }
 
 /* hides the box that stores the icon drawings */
@@ -123,30 +125,36 @@ nav a {
 /* ========== 3. First screen ========== */
 
 header {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 32px;
-  max-width: 1000px;
-  min-height: calc(100svh - 60px);
-  margin: auto;
-  padding: 24px 20px;
-}
-
-.intro {
-  display: grid;
-  justify-items: center;
+  justify-content: center;
   gap: 18px;
+  min-height: calc(100svh - 60px);
+  padding: 20px 16px;
 }
 
-.name {
-  display: block;
-  width: 100%;
-  max-width: 560px;
+/* read by screen readers and search engines, not shown */
+.hidden-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 
 .motto {
-  width: clamp(110px, 14vw, 160px);
+  width: 190px;
+  animation: rise 0.8s ease both;
+}
+
+.dome {
+  width: min(80vw, 340px);
+  height: min(42svh, 430px);
+  object-fit: cover;
+  border: 3px solid #c9a44c;
+  border-radius: 999px 999px 18px 18px;
+  animation: rise 0.8s 0.15s ease both;
 }
 
 .actions {
@@ -154,35 +162,21 @@ header {
   flex-wrap: wrap;
   justify-content: center;
   gap: 10px;
+  animation: rise 0.8s 0.3s ease both;
 }
 
-.dome {
-  justify-self: center;
-  width: 100%;
-  max-width: 380px;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border: 3px solid #c9a44c;
-  border-radius: 999px 999px 18px 18px;
-  animation: rise 1s ease both;
-  transition: transform 0.4s;
+/* both buttons have the same size */
+.actions .btn {
+  justify-content: center;
+  width: 260px;
+  margin-top: 0;
 }
 
-.dome:hover {
-  transform: translateY(-6px);
-}
-
-/* items appear one after another when the page opens */
-.intro > * {
-  animation: rise 0.8s ease both;
-}
-
-.intro > :nth-child(2) {
-  animation-delay: 0.15s;
-}
-
-.intro > :nth-child(3) {
-  animation-delay: 0.3s;
+.intro {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding: 10px 16px 20px;
 }
 
 @keyframes rise {
@@ -214,7 +208,7 @@ section {
 
 h2 {
   margin-bottom: 20px;
-  color: #0f4a38;
+  color: #37811f;
   font-size: 1.8rem;
 }
 
@@ -410,11 +404,12 @@ ul {
   gap: 8px;
   margin-top: 10px;
   padding: 10px 24px;
-  background: #c9a44c;
-  color: #0f3d2c;
+  background: linear-gradient(135deg, #b8902f, #fbe9a6 45%, #d9b556 65%, #f6dd8c);
+  color: #0f4a38;
   border: 2px solid #c9a44c;
+  box-shadow: 0 4px 12px rgba(184, 144, 47, 0.35);
   border-radius: 30px;
-  font-weight: bold;
+  font-weight: 800;
   text-decoration: none;
   cursor: pointer;
   transition: transform 0.2s;
@@ -423,10 +418,6 @@ ul {
 .btn:hover,
 .btn:active {
   transform: scale(1.05);
-}
-
-.btn.ghost {
-  background: transparent;
 }
 
 .btn .ic {
@@ -455,6 +446,123 @@ footer svg {
   color: #f0d58a;
 }
 
+/* ========== First screen text and "who is it for" ========== */
+
+.lead {
+  max-width: 520px;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+
+.features li,
+.who li {
+  background: rgba(255, 253, 247, 0.93);
+  border: 1px solid #c9a44c;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px;
+  border-radius: 30px;
+  color: #0f4a38;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.features .ic {
+  width: 18px;
+  height: 18px;
+  color: #a98526;
+}
+
+.who {
+  display: grid;
+  gap: 10px;
+  max-width: 640px;
+  margin: 0 auto 18px;
+  padding: 0;
+  list-style: none;
+  text-align: right;
+}
+
+.who li {
+  padding: 12px 16px;
+  border-right: 4px solid #0f4a38;
+  border-radius: 14px;
+}
+
+/* ========== Highlights and goals ========== */
+
+/* gold line under the numbers */
+.num {
+  border-bottom: 3px solid #c9a44c;
+}
+
+/* bright green from the logo */
+.special {
+  color: #37811f;
+  font-weight: bold;
+}
+
+.goals {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 14px;
+}
+
+.goal {
+  padding: 16px;
+  background: rgba(255, 253, 247, 0.95);
+  border: 1px solid #c9a44c;
+  border-top: 5px solid #37811f;
+  border-radius: 18px;
+}
+
+.goal ul {
+  text-align: right;
+}
+
+.order {
+  display: inline-block;
+  padding: 0 18px;
+  background: #0f4a38;
+  color: #f0d58a;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+/* "Quran" / "Hadith" titles above the subject cards */
+.group {
+  margin: 18px 0 10px;
+  font-size: 1.3rem;
+}
+
+/* first sentence under the first screen */
+.lead.big {
+  font-size: 1.25rem;
+}
+
+/* the last four subjects sit in one row on computers */
+.grid.four {
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 16px;
+}
+
+@media (max-width: 960px) {
+  .grid.four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* ========== 10. Phones ========== */
 
 @media (max-width: 700px) {
@@ -480,34 +588,34 @@ footer svg {
 
   /* first screen */
   header {
-    grid-template-columns: 1fr;
-    align-content: center;
     gap: 14px;
-    padding: 14px 16px 20px;
-  }
-
-  .intro {
-    gap: 10px;
-  }
-
-  .name {
-    max-width: 340px;
   }
 
   .motto {
-    width: 80px;
+    width: 150px;
   }
 
   .btn {
     margin-top: 0;
-    padding: 6px 18px;
+    padding: 7px 16px;
     font-size: 0.9rem;
   }
 
-  .dome {
-    width: min(76vw, 300px);
-    height: min(40svh, 340px);
-    aspect-ratio: auto;
+  .lead {
+    font-size: 0.9rem;
+  }
+
+  .lead.big {
+    font-size: 1.1rem;
+  }
+
+  .features {
+    gap: 6px;
+  }
+
+  .features li {
+    padding: 3px 10px;
+    font-size: 0.78rem;
   }
 
   /* smaller text and spacing */
@@ -536,6 +644,11 @@ footer svg {
 
   .panel {
     padding: 14px;
+  }
+
+  .grid.four {
+    grid-template-columns: 1fr;
+    margin-top: 10px;
   }
 
   /* subject cards become short rows: icon beside the text */
@@ -620,5 +733,67 @@ footer svg {
 
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* all subject cards have the same height (closed) */
+.card:not([open]) {
+  min-height: 290px;
+}
+
+/* space between the first four subjects and the last four */
+.grid.four {
+  margin-top: 40px;
+}
+
+/* subject cards on phones */
+@media (max-width: 700px) {
+  .card:not([open]) {
+    min-height: 168px;
+    align-content: center;
+  }
+
+  .card {
+    padding: 16px 14px;
+  }
+
+  summary {
+    grid-template-columns: 48px 1fr;
+  }
+
+  summary h3 {
+    line-height: 1.6;
+    margin-bottom: 4px;
+  }
+
+  .badge {
+    width: 48px;
+    height: 48px;
+    align-self: center;
+  }
+
+  .badge .ic {
+    width: 24px;
+    height: 24px;
+  }
+
+  summary p {
+    line-height: 1.7;
+  }
+
+  .more {
+    justify-self: start;
+    margin-top: 8px;
+    padding: 0 14px;
+    border: 1px solid #c9a44c;
+    border-radius: 30px;
+  }
+
+  .grid {
+    gap: 12px;
+  }
+
+  .grid.four {
+    margin-top: 32px;
   }
 }
